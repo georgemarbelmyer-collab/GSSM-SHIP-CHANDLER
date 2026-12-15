@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GSSM Comércio e Prestação de Serviços, Lda - Ship Chandler e fornecimento marítimo completo em Luanda, Benguela e Namibe, Angola.">
+    <title>GSSM, LDA | Ship Chandler &amp; Fornecimento Marítimo em Angola</title>
+    <link rel="icon" type="image/jpeg" href="./logo-gssm.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sea-dark: #071324;
+            --sea-navy: #0e2442;
+            --maritime-blue: #0077e6;
+            --maritime-bright: #1c92ff;
+            --white: #ffffff;
+            --gray-light: #f3f6fa;
+            --text-dark: #16202c;
+            --text-muted: #5a6a7e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.65;
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Barra Superior */
+        .top-bar {
+            background-color: var(--sea-dark);
+            color: var(--white);
+            font-size: 0.84rem;
+            padding: 9px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            border-bottom: 2px solid var(--maritime-blue);
+        }
+
+        .top-bar span {
+            color: var(--maritime-bright);
+            font-weight: 700;
+        }
+
+        .top-bar a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.25s;
+        }
+
+        .top-bar a:hover {
+            color: var(--maritime-bright);
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 2px 18px rgba(7, 19, 36, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 5%;
+            max-width: 1240px;
+            margin: 0 auto;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+        }
+
+        .brand img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .brand-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.28rem;
+            font-weight: 800;
+            color: var(--sea-dark);
+            line-height: 1.1;
+        }
+
+        .brand-subtitle {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--maritime-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 26px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--sea-navy);
+            font-weight: 600;
+            font-size: 0.94rem;
+            transition: color 0.25s;
+        }
+
+        .nav-links a:hover {
+            color: var(--maritime-blue);
+        }
+
+        .btn-cta-nav {
+            background-color: var(--maritime-blue);
+            color: var(--white) !important;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 700 !important;
+            transition: background-color 0.25s !important;
+        }
+
+        .btn-cta-nav:hover {
+            background-color: var(--sea-navy);
+        }
+
+        /* Secção Hero com Fundo Marítimo e Logístico */
+        .hero {
+            position: relative;
+            min-height: 82vh;
+            display: flex;
+            align-items: center;
+            padding: 65px 5%;
+            color: var(--white);
+            /* Para usar uma imagem própria de fundo, coloca url('fundo-gssm.jpg') antes do gradiente */
+            background:
+                radial-gradient(circle at 82% 25%, rgba(0, 119, 230, 0.28) 0%, transparent 48%),
+                radial-gradient(circle at 15% 85%, rgba(28, 146, 255, 0.16) 0%, transparent 55%),
+                linear-gradient(135deg, #050d1a 0%, #0e2442 58%, #071324 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 44px;
+            align-items: center;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(0, 119, 230, 0.22);
+            border: 1px solid var(--maritime-bright);
+            color: #7cc4ff;
+            padding: 6
